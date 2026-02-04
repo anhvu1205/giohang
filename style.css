@@ -1,0 +1,98 @@
+head{
+    font-family:'Times New Roman', Times, serif;
+    background-color: #f8f8f8;
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+body {
+    font-family:'Times New Roman', Times, serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.product-list, .cart-area {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+h2 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f1f1;
+    padding: 10px 0;
+}
+
+.item img {
+    width: 80px;            
+    height: 80px;           
+    object-fit: cover;      
+    border-radius: 8px;    
+    border: 1px solid #ddd; 
+}
+
+.btn-add {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+input[type="number"] {
+    width: 50px;
+    text-align: center;
+}
+
+.btn-update {
+    background: #ffc107;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-delete {
+    color: red;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.total-row {
+    font-weight: bold;
+    font-size: 1.2em;
+    text-align: right;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
